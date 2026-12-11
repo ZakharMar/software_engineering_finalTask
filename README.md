@@ -190,16 +190,16 @@ http://127.0.0.1:8001/docs
 
 **1. Создание короткой ссылки**
 
-![Создание короткой ссылки](docs/screenshots/07-shorturl-create.jpg)
-![Создание задачи](docs/screenshots/7>7.jpg)
+![Создание короткой ссылки](fastapi-microservices/docs/screenshots/07-shorturl-create.jpg)
+![Создание задачи](fastapi-microservices/docs/screenshots/7>7.jpg)
 
 **2. Получение информации о ссылке**
 
-![Статистика ссылки](docs/screenshots/08-shorturl-stats.jpg)
+![Статистика ссылки](fastapi-microservices/docs/screenshots/08-shorturl-stats.jpg)
 
 **3. Проверка перенаправления**
 
-![Перенаправление](docs/screenshots/09-shorturl-redirect.jpg)
+![Перенаправление](fastapi-microservices/docs/screenshots/09-shorturl-redirect.jpg)
 
 ## 3. Контейнеризация с помощью Docker
 
