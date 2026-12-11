@@ -111,25 +111,25 @@ http://127.0.0.1:8002/docs
 
 **1. Создание задачи**
 
-![Создание задачи](docs/screenshots/01-todo-create.jpg)
-![Создание задачи](docs/screenshots/1>1.jpg)
+![Создание задачи](fastapi-microservices/docs/screenshots/01-todo-create.jpg)
+![Создание задачи](fastapi-microservices/docs/screenshots/1>1.jpg)
 
 **2. Получение задачи по ID**
 
-![Получение списка](docs/screenshots/02-todo-list.jpg)
+![Получение списка](fastapi-microservices/docs/screenshots/02-todo-list.jpg)
 
 **3. Обновление задачи**
 
-![Обновление задачи](docs/screenshots/04-todo-update.jpg)
-![Создание задачи](docs/screenshots/3>3.jpg)
+![Обновление задачи](fastapi-microservices/docs/screenshots/04-todo-update.jpg)
+![Создание задачи](fastapi-microservices/docs/screenshots/3>3.jpg)
 
 **4. Удаление задачи**
 
-![Удаление задачи](docs/screenshots/05-todo-delete.jpg)
+![Удаление задачи](fastapi-microservices/docs/screenshots/05-todo-delete.jpg)
 
 **5. Проверка пустого списка после удаления**
 
-![Пустой список](docs/screenshots/06-todo-empty.jpg)
+![Пустой список](fastapi-microservices/docs/screenshots/06-todo-empty.jpg)
 
 ## 2. Short URL Service
 
