@@ -1,0 +1,18 @@
+
+FROM python:3.12-slim
+
+WORKDIR /app
+ENV DB_PATH=/app/data/todo.db
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir --default-timeout=120 --retries=10 -r requirements.txt
+
+COPY main.py .
+
+RUN mkdir -p /app/data
+
+VOLUME /app/data
+
+EXPOSE 80
+
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "80"]
